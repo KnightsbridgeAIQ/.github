@@ -6,8 +6,9 @@ Use this repository's **Security → Report a vulnerability** tab (preferred),
 or email **security@kxco.ai**. Do not open public issues for security
 reports. PGP key available on request.
 
-We acknowledge reports within **48 hours** and credit reporters in release
-notes unless they request otherwise.
+We acknowledge reports within **2 business days** and give a triage decision
+within **5 business days**. We credit reporters in release notes unless they
+request otherwise. Full policy: <https://kxco.ai/security>
 
 ## Disclosure
 
